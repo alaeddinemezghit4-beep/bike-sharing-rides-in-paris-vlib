@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Local logs
+*.log
+
+# Large local datasets
+may-june-2024-for-kaggle.csv
+data/velib_clean.parquet
+
+# Generated notebook execution copy
+notebooks/*.executed.ipynb
+
+# Local Streamlit state
+.streamlit/
